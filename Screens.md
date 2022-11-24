@@ -1,0 +1,19 @@
+- MainScreen
+	- Übersicht von allen gescannten dokumenten
+		- Tags
+		- Filtermöglichkeit (Suche)
+	- Status: Hochgeladen
+	- Statistik z. B als Fußleiste
+	-> Dokumentenfreigabe
+	->  Bearbeiten (Tags)
+	-> Neues Dokument
+- Bildaufnahme (Kamera)
+	- Geht hoffentlich als Intent
+- Neues Dokument 
+	->Bildaufnahme
+	- Man kann durchrushen, oder ordentlich sein
+		- Tags
+		- Titel
+- Dokumentenfreigabe
+	- Nutzer auswählen
+	- Suche
