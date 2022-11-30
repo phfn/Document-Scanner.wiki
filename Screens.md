@@ -2,7 +2,7 @@
 	- Übersicht von allen gescannten dokumenten
 		- Tags
 		- Filtermöglichkeit (Suche)
-	- Status: Hochgeladen
+		- Status: Hochgeladen
 	- Statistik z. B als Fußleiste
 	-> Dokumentenfreigabe
 	->  Bearbeiten (Tags)
