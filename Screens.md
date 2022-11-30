@@ -11,6 +11,7 @@
 	- Geht hoffentlich als Intent
 - Neues Dokument 
 	->Bildaufnahme
+	- Übersicht über gescannte seiten des Dokuments
 	- Man kann durchrushen, oder ordentlich sein
 		- Tags
 		- Titel
