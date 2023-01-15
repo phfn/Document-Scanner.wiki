@@ -1,5 +1,3 @@
-# UI-Test
- 
 ## Vorbereitung
 
 Bereite ein Handy vor, wo die App in [dieser](https://cloud.phfn.de/s/L2FkdRQNtnYRPWB) Version schon installiert ist.
