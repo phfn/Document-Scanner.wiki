@@ -1,3 +1,22 @@
+# UI-Test
+ 
+## Vorbereitung
+
+Bereite ein Handy vor, wo die App in [dieser](https://cloud.phfn.de/s/L2FkdRQNtnYRPWB) Version schon installiert ist.
+Gib dem Tester dein Handy, wo die App schon installiert ist.
+Achte genau darauf was der Tester macht. 
+Wenn möglich, mach eine Aufnahme des Tests, dann kannst du später nochmal rein gucken.
+Mach dir viele Notizen.
+
+Besonders wichtig: 
+
+- Wann ist etwas verwirrent
+- Wo stockt der Tester
+- Wann geht der Tester einen "falschen" Weg
+
+Lass den Tester am Ende diesen Fragebogen ausfüllen.
+`https://cloud.phfn.de/apps/forms/s/B88a549xaQHaFrqnrPBS27ZM`
+
 ## Lautes Denken
 
 Der Tester soll angehalten werden, möglichst all seine Gedanken auszusprechen.
@@ -29,8 +48,13 @@ Also: Einmal handy schnappen und vormachen.
 
 ## Einleitung
 
-Erzähl dem Tester was unsere App machen soll.
-Zeige dem Tester die App aber noch nicht.
+Erzähl dem Tester ein wenig über unsere App.
+Gib ihm anschließend das Gerät, und lass ihn folgende Aufgaben abarbeiten.
+Lass ihn eine aufgabe nach der anderen erledigen
+
+Grundlegend sollte der Tester alle Aufgaben ohne Hilfe abarbeiten.
+Wenn ein Tester partou nicht weiter kommt, gib einen Hinweis, damit der Tester nicht frustriert ist.
+
 
 
 ## Aufgaben
@@ -51,21 +75,3 @@ Darauf, wie er Tags erstellt sollte er irgendwie selber kommen.
 
 ### Lösche das zweite Dokument
 
-## Ablauf
-
-Gib dem Tester dein Handy, wo die App schon installiert ist.
-Achte genau darauf was der Tester macht. 
-Wenn möglich, mach eine Aufnahme des Tests, dann kannst du später nochmal rein gucken.
-Mach dir viele Notizen.
-
-Besonders wichtig: 
-
-- Wann ist etwas verwirrent
-- Wo stockt der Tester
-- Wann geht der Tester einen "falschen" Weg
-
-Grundlegend sollte der Tester alle Aufgaben ohne Hilfe abarbeiten.
-Wenn ein Tester partou nicht weiter kommt, gib einen Hinweis, damit der Tester nicht frustriert ist.
-
-Lass den Tester am Ende diesen Fragebogen ausfüllen.
-https://cloud.phfn.de/apps/forms/s/B88a549xaQHaFrqnrPBS27ZM
