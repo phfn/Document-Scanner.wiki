@@ -14,7 +14,7 @@ Dabei hat jedes Bild als Dateiname eine UUID, welche in der `images` Liste eines
 ## SQLite/Rooms
 Hier werden Daten in einer lokalen SQLite Datenbank gehalten.
 Alle Anfragen laufen hierbei über Rooms.
-Es gibt die Klassen "Document", "Image" und "Tag", zusätzlich noch "DocumentImageRelation" und "DocumentTagRelation".
+Es gibt die Klassen `Document`, `Image` und `Tag`, zusätzlich noch `DocumentImageRelation` und `DocumentTagRelation`.
 Für jede dieser Klassen erstellt Rooms eine Tabelle.
 Dabei hat Document einen Title, Image eine URI und Tag einen Name.
 Zusätzlich hat jede auch noch einen ID.
